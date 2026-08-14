@@ -1,0 +1,95 @@
+.future-cta-section {
+  background-color: var(--color-dark-space);
+  color: var(--color-white);
+  padding: 8.5rem 0;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+
+.future-cta-container {
+  max-width: 880px;
+  position: relative;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.future-glow-backdrop {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 500px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(237, 27, 36, 0.25) 0%, rgba(35, 64, 142, 0.35) 50%, transparent 75%);
+  filter: blur(50px);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.future-headline {
+  font-size: 3.5rem;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  color: var(--color-white);
+  margin-bottom: 1.5rem;
+  z-index: 5;
+}
+
+.future-blue-text {
+  color: #60a5fa;
+}
+
+.future-subtitle {
+  font-size: 1.25rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.75);
+  margin-bottom: 2.75rem;
+  max-width: 620px;
+  z-index: 5;
+  font-weight: 300;
+}
+
+.future-actions {
+  z-index: 5;
+  margin-bottom: 2rem;
+}
+
+.future-btn-launch {
+  padding: 1rem 2.8rem;
+  font-size: 1.05rem;
+  border-radius: 50px;
+}
+
+.future-btn-arrow {
+  font-size: 1.2rem;
+  transition: transform 0.25s ease;
+}
+
+.future-btn-launch:hover .future-btn-arrow {
+  transform: translateX(4px);
+}
+
+.future-footnote {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.4);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  z-index: 5;
+}
+
+@media (max-width: 768px) {
+  .future-cta-section {
+    padding: 5.5rem 0;
+  }
+  .future-headline {
+    font-size: 2.35rem;
+  }
+  .future-subtitle {
+    font-size: 1.05rem;
+  }
+}

@@ -1,0 +1,230 @@
+.dashboard-topbar {
+  height: 64px;
+  background-color: var(--color-white);
+  border-bottom: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 90;
+  box-sizing: border-box;
+  font-family: var(--font-family);
+}
+
+.topbar-left-zone {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.btn-mobile-menu-trigger {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--color-text-dark);
+  padding: 0.25rem;
+}
+
+/* Minimal Search Bar */
+.topbar-search-trigger {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  background-color: #f8fafc;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 0.45rem 0.85rem;
+  width: 260px;
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.topbar-search-trigger:hover {
+  border-color: #cbd5e1;
+  background-color: var(--color-white);
+}
+
+.search-icon-muted {
+  color: var(--color-text-muted);
+}
+
+.search-placeholder-text {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  flex-grow: 1;
+  text-align: left;
+}
+
+.search-shortcut-badge {
+  font-size: 0.7rem;
+  font-weight: 600;
+  background-color: #f1f5f9;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  padding: 0.1rem 0.35rem;
+  color: var(--color-text-muted);
+}
+
+/* Right Zone */
+.topbar-right-zone {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.topbar-date-display {
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--color-text-muted);
+}
+
+.topbar-icon-button {
+  background: none;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-body);
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.topbar-icon-button:hover {
+  background-color: #f8fafc;
+  color: var(--color-text-dark);
+}
+
+/* User Profile Trigger */
+.topbar-user-dropdown-root {
+  position: relative;
+}
+
+.topbar-user-trigger {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.25rem 0.5rem;
+  border-radius: 8px;
+  transition: var(--transition-fast);
+  font-family: inherit;
+}
+
+.topbar-user-trigger:hover {
+  background-color: #f8fafc;
+}
+
+.user-avatar-circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: var(--color-primary-blue);
+  color: var(--color-white);
+  font-size: 0.85rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.user-display-name {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--color-text-dark);
+}
+
+.user-dropdown-arrow {
+  color: var(--color-text-muted);
+}
+
+/* Popover Menu */
+.topbar-user-menu-popover {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  width: 200px;
+  padding: 0.5rem;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  text-align: left;
+}
+
+.user-menu-header {
+  padding: 0.5rem 0.65rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.user-menu-header strong {
+  font-size: 0.85rem;
+  color: var(--color-text-dark);
+}
+
+.user-menu-header span {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+.user-menu-divider {
+  height: 1px;
+  background-color: var(--color-border-light);
+  margin: 0.25rem 0;
+}
+
+.user-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.5rem 0.65rem;
+  border: none;
+  background: none;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 0.82rem;
+  color: var(--color-text-dark);
+  cursor: pointer;
+  transition: var(--transition-fast);
+  text-align: left;
+  width: 100%;
+}
+
+.user-menu-item:hover {
+  background-color: #f8fafc;
+}
+
+.user-menu-item.item-danger {
+  color: var(--color-accent-red);
+}
+
+.user-menu-item.item-danger:hover {
+  background-color: #fef2f2;
+}
+
+@media (max-width: 768px) {
+  .btn-mobile-menu-trigger {
+    display: flex;
+  }
+  .topbar-search-trigger {
+    width: 180px;
+  }
+  .topbar-date-display {
+    display: none;
+  }
+  .user-display-name {
+    display: none;
+  }
+}

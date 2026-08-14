@@ -1,0 +1,102 @@
+.trust-section {
+  background-color: var(--color-white);
+  border-top: 1px solid var(--color-border-light);
+  padding: 5rem 0;
+}
+
+.trust-header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.trust-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+/* Individual Trust card styling */
+.trust-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 2rem 1.75rem;
+  box-shadow: var(--shadow-subtle);
+  position: relative;
+  transition: var(--transition-smooth);
+}
+
+.trust-card:hover {
+  border-color: var(--color-primary-blue);
+  box-shadow: var(--shadow-card);
+}
+
+.trust-card-indicator {
+  position: absolute;
+  left: 0;
+  top: 2rem;
+  bottom: 2rem;
+  width: 4px;
+  background-color: var(--color-primary-blue);
+  border-radius: 0 4px 4px 0;
+}
+
+.trust-card-title {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--color-primary-blue);
+  margin-bottom: 0.5rem;
+  padding-left: 0.5rem;
+}
+
+.trust-card-desc {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--color-gray-medium);
+  font-weight: 400;
+  padding-left: 0.5rem;
+}
+
+/* Disclaimer / Safety notice box */
+.trust-disclaimer-box {
+  background-color: var(--color-gray-light);
+  border: 1px solid var(--color-border);
+  border-left: 4px solid var(--color-accent-red);
+  border-radius: 12px;
+  padding: 1.75rem 2rem;
+  margin-top: 3.5rem;
+  box-shadow: var(--shadow-subtle);
+  text-align: left;
+}
+
+.disclaimer-badge {
+  font-size: 0.75rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  color: var(--color-accent-red);
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.disclaimer-text {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--color-gray-medium);
+  font-weight: 400;
+}
+
+/* Mobile responsive layout */
+@media (max-width: 768px) {
+  .trust-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+  
+  .trust-disclaimer-box {
+    margin-top: 2.5rem;
+    padding: 1.25rem;
+  }
+}

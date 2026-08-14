@@ -1,0 +1,43 @@
+.quote-gradient-banner {
+  background: linear-gradient(90deg, #ED1B24 0%, #a01844 35%, #23408E 100%);
+  padding: 3.5rem 0;
+  color: var(--color-white);
+  text-align: center;
+}
+
+.quote-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  max-width: 900px;
+}
+
+.quote-phrase {
+  font-family: var(--font-family);
+  font-size: 1.85rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--color-white);
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.01em;
+}
+
+.quote-mark {
+  font-size: 2.2rem;
+  opacity: 0.9;
+  font-family: Georgia, serif;
+}
+
+.quote-author {
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.85);
+  letter-spacing: 0.05em;
+}
+
+@media (max-width: 768px) {
+  .quote-phrase {
+    font-size: 1.35rem;
+  }
+}

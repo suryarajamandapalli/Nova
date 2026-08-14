@@ -1,0 +1,333 @@
+.visualization-section {
+  background-color: var(--color-white);
+}
+
+.visualization-header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Pipeline Flow Layout */
+.pipeline-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 6rem;
+  overflow-x: auto;
+  padding: 1.5rem 0;
+}
+
+.pipeline-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.pipeline-outputs {
+  display: flex;
+  align-items: center;
+}
+
+.pipeline-node {
+  padding: 0.75rem 1.15rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-align: center;
+  min-width: 130px;
+  background-color: var(--color-white);
+  transition: var(--transition-fast);
+}
+
+.node-input {
+  border: 1px solid var(--color-border);
+  color: var(--color-gray-medium);
+}
+
+.node-input:hover {
+  border-color: var(--color-primary-blue);
+  color: var(--color-primary-blue);
+}
+
+.node-output {
+  border: 2px solid var(--color-primary-blue);
+  background-color: rgba(35, 64, 142, 0.05);
+  color: var(--color-primary-blue);
+  letter-spacing: 0.05em;
+}
+
+.pipeline-connector {
+  width: 140px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.connector-svg {
+  width: 100%;
+  height: 100%;
+}
+
+.pipeline-core {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.nova-engine-hub {
+  position: relative;
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  background-color: var(--color-primary-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 5;
+}
+
+.hub-core {
+  font-size: 0.95rem;
+  font-weight: 900;
+  color: var(--color-white);
+  letter-spacing: 0.1em;
+  z-index: 10;
+}
+
+.hub-ring {
+  position: absolute;
+  inset: -6px;
+  border: 1.5px solid var(--color-primary-blue);
+  border-radius: 50%;
+  opacity: 0.3;
+  z-index: 1;
+  animation: pulse-subtle 3s ease-in-out infinite alternate;
+}
+
+/* Interactive Trajectory Chart Layout */
+.trajectory-chart-container {
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 0.85rem;
+  margin-bottom: 2rem;
+}
+
+.chart-header h3 {
+  font-size: 1.5rem;
+  font-weight: 900;
+}
+
+.chart-info-text {
+  font-size: 0.85rem;
+  color: var(--color-gray-medium);
+  font-weight: 300;
+}
+
+.chart-layout {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: 3rem;
+  align-items: stretch;
+}
+
+/* Chart visualization space */
+.chart-visual {
+  position: relative;
+  width: 100%;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: var(--shadow-medium);
+  display: flex;
+  align-items: center;
+  padding: 1.5rem;
+}
+
+.chart-svg-element {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+/* Clickable chart points */
+.chart-point-group {
+  cursor: pointer;
+  outline: none;
+}
+
+.click-target {
+  pointer-events: all;
+}
+
+.chart-point-group circle:nth-child(2) {
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.chart-point-group:hover circle:nth-child(2),
+.chart-point-group.active circle:nth-child(2) {
+  transform: scale(1.4);
+}
+
+/* Sidebar Details Styles */
+.chart-sidebar {
+  display: flex;
+}
+
+.sidebar-card {
+  width: 100%;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  background-color: var(--color-white);
+  padding: 2rem;
+  box-shadow: var(--shadow-medium);
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.sidebar-card-header {
+  border-bottom: 2px solid var(--color-primary-blue);
+  padding-bottom: 0.75rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 1.25rem;
+  transition: var(--transition-fast);
+}
+
+.sidebar-obs-label {
+  font-size: 1.15rem;
+  font-weight: 900;
+  color: var(--color-primary-blue);
+}
+
+.sidebar-obs-date {
+  font-size: 0.85rem;
+  color: var(--color-gray-medium);
+  font-weight: 700;
+}
+
+.sidebar-obs-status {
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 1rem;
+}
+
+.sidebar-obs-desc {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--color-gray-medium);
+  font-weight: 300;
+  margin-bottom: 2rem;
+}
+
+.sidebar-metrics {
+  margin-top: auto;
+  border-top: 1px solid var(--color-border-light);
+  padding-top: 1.5rem;
+}
+
+.sidebar-metrics h4 {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-gray-medium);
+  margin-bottom: 1rem;
+}
+
+.metric-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--color-gray-light);
+  font-size: 0.9rem;
+}
+
+.metric-row:last-child {
+  border-bottom: none;
+}
+
+.metric-name {
+  color: var(--color-gray-medium);
+  font-weight: 400;
+}
+
+.metric-val {
+  color: var(--color-primary-blue);
+  font-weight: 700;
+}
+
+.metric-status {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  padding: 0.15rem 0.4rem;
+  border-radius: 2px;
+}
+
+.status-optimal {
+  background-color: rgba(35, 64, 142, 0.08);
+  color: var(--color-primary-blue);
+}
+
+.status-normal {
+  background-color: var(--color-gray-light);
+  color: var(--color-gray-medium);
+}
+
+.status-muted {
+  background-color: var(--color-gray-light);
+  color: var(--color-gray-medium);
+}
+
+.status-attention {
+  background-color: rgba(237, 27, 36, 0.08);
+  color: var(--color-accent-red);
+}
+
+/* Tablet adjustments */
+@media (max-width: 1024px) {
+  .chart-layout {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .pipeline-container {
+    justify-content: flex-start;
+    padding-inline: 1rem;
+  }
+  
+  .chart-header {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .chart-visual {
+    overflow-x: auto;
+  }
+  
+  .chart-svg-element {
+    min-width: 500px;
+  }
+}

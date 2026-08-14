@@ -1,0 +1,184 @@
+.auth-split-viewport {
+  min-height: 100vh;
+  display: flex;
+  background-color: var(--color-white);
+  font-family: var(--font-family);
+  overflow-x: hidden;
+}
+
+/* ──────────────── LEFT BRAND PANEL (65% on Desktop) ──────────────── */
+.auth-left-brand-panel {
+  flex: 0 0 62%;
+  background-color: #08101F;
+  color: var(--color-white);
+  padding: 4rem 5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: left;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.left-brand-top {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.split-brand-logo {
+  font-size: 2rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  color: var(--color-white);
+  text-decoration: none;
+  line-height: 1;
+}
+
+.split-brand-red {
+  color: #ED1C24;
+}
+
+.split-brand-tag {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #94a3b8;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Left Body */
+.left-brand-body {
+  max-width: 620px;
+  margin: 3rem 0;
+}
+
+.split-hero-headline {
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+  color: #f8fafc;
+  margin-bottom: 2.75rem;
+}
+
+.split-hero-headline span {
+  color: #38bdf8;
+  display: block;
+}
+
+/* Vertical Stream */
+.vertical-convergence-stream {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.stream-node-box {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 0.85rem 1.25rem;
+  transition: var(--transition-fast);
+}
+
+.stream-node-box:hover {
+  background-color: rgba(255, 255, 255, 0.06);
+  border-color: rgba(56, 189, 248, 0.3);
+}
+
+.stream-node-box.node-twin-highlight {
+  background-color: rgba(48, 74, 150, 0.25);
+  border-color: rgba(56, 189, 248, 0.4);
+}
+
+.stream-node-icon {
+  color: #38bdf8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.stream-node-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.stream-node-title {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: #f8fafc;
+  line-height: 1.2;
+}
+
+.stream-node-desc {
+  font-size: 0.78rem;
+  color: #94a3b8;
+}
+
+.stream-down-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #475569;
+  padding: 0.15rem 0;
+}
+
+/* Trust Footer */
+.left-brand-footer {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.trust-pill-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #94a3b8;
+}
+
+.trust-pill-item svg {
+  color: #34d399;
+}
+
+/* ──────────────── RIGHT FORM PANEL (35% on Desktop) ──────────────── */
+.auth-right-form-panel {
+  flex: 0 0 38%;
+  background-color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 3.5rem;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+
+.form-panel-inner {
+  width: 100%;
+  max-width: 400px;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+  .auth-split-viewport {
+    flex-direction: column;
+  }
+  .auth-left-brand-panel {
+    flex: 1 1 auto;
+    padding: 3rem 2rem;
+  }
+  .auth-right-form-panel {
+    flex: 1 1 auto;
+    padding: 3rem 2rem;
+  }
+  .split-hero-headline {
+    font-size: 2rem;
+  }
+}

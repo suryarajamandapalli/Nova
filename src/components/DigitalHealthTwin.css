@@ -1,0 +1,331 @@
+.twin-section {
+  background-color: var(--color-white);
+  padding: 6.5rem 0;
+  border-top: 1px solid var(--color-border);
+  position: relative;
+}
+
+.twin-header-block {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.twin-header-block .section-desc {
+  margin-inline: auto;
+}
+
+/* Converging Streams Banner */
+.stream-converge-bar {
+  background-color: #f8fafc;
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 3.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.stream-heading {
+  font-size: 0.72rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  color: var(--color-primary-blue);
+  text-transform: uppercase;
+}
+
+.stream-badges-flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.stream-badge-node {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  padding: 0.4rem 0.85rem;
+  border-radius: 50px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--color-gray-dark);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.stream-icon {
+  font-size: 1rem;
+}
+
+/* Twin Interactive Stage Grid */
+.twin-interactive-stage {
+  display: grid;
+  grid-template-columns: 0.85fr 1fr 1.15fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+/* Left: System Selector List */
+.twin-system-selector {
+  background-color: #f8fafc;
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.selector-title {
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: var(--color-gray-medium);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  text-align: left;
+  margin-bottom: 0.25rem;
+}
+
+.systems-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.system-select-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.8rem 1rem;
+  background-color: var(--color-white);
+  border: 1.5px solid var(--color-border);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: var(--transition-fast);
+  text-align: left;
+  width: 100%;
+}
+
+.system-select-btn:hover {
+  border-color: var(--color-primary-blue);
+  transform: translateX(3px);
+}
+
+.system-select-btn.active {
+  border-color: var(--color-primary-blue);
+  background-color: #f0f4ff;
+  box-shadow: 0 4px 15px rgba(35, 64, 142, 0.1);
+}
+
+.sys-btn-icon {
+  font-size: 1.1rem;
+}
+
+.sys-name {
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: var(--color-gray-dark);
+}
+
+.sys-indicator-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-left: auto;
+  opacity: 0.8;
+}
+
+/* Center: Hologram Viewport */
+.twin-hologram-viewport {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hologram-glass-canvas {
+  position: relative;
+  width: 100%;
+  max-width: 320px;
+  height: 480px;
+  background: radial-gradient(circle at center, rgba(35, 64, 142, 0.04) 0%, rgba(255, 255, 255, 0.95) 75%);
+  border: 1px solid var(--color-border);
+  border-radius: 20px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hologram-aura {
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  border: 1px solid var(--color-primary-blue);
+  opacity: 0.2;
+  animation: pulse-soft 4s infinite ease-in-out;
+}
+
+.twin-body-svg {
+  width: 100%;
+  height: 90%;
+  z-index: 5;
+}
+
+.hologram-scanner-ray {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #3b82f6, #ED1B24, transparent);
+  box-shadow: 0 0 15px #3b82f6;
+  animation: scan-line 5s linear infinite;
+  z-index: 10;
+}
+
+/* Right: Telemetry Panel */
+.twin-telemetry-panel {
+  text-align: left;
+}
+
+.telemetry-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: 20px;
+  padding: 2.25rem;
+  box-shadow: var(--shadow-card);
+}
+
+.telemetry-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.telemetry-sys-icon {
+  font-size: 2rem;
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  background-color: #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.telemetry-tag {
+  font-size: 0.7rem;
+  font-weight: 800;
+  color: var(--color-gray-medium);
+  letter-spacing: 0.08em;
+  display: block;
+}
+
+.telemetry-system-name {
+  font-size: 1.45rem;
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+/* Telemetry Metrics Grid */
+.telemetry-metrics-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.85rem;
+  margin-bottom: 1.5rem;
+}
+
+.telemetry-metric-box {
+  background-color: #f8fafc;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  padding: 0.85rem 1.15rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.t-metric-label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--color-gray-medium);
+}
+
+.t-metric-val {
+  font-size: 1.05rem;
+  font-weight: 900;
+  color: var(--color-gray-dark);
+}
+
+.t-metric-status {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--color-primary-blue);
+  background-color: #e0e7ff;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+}
+
+/* Insight Box */
+.telemetry-insight-box {
+  background-color: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 10px;
+  padding: 1rem 1.15rem;
+  margin-bottom: 1.25rem;
+}
+
+.insight-badge {
+  font-size: 0.68rem;
+  font-weight: 900;
+  color: #166534;
+  letter-spacing: 0.05em;
+  display: block;
+  margin-bottom: 0.35rem;
+}
+
+.insight-text {
+  font-size: 0.88rem;
+  color: #15803d;
+  line-height: 1.5;
+  margin: 0;
+  font-weight: 500;
+}
+
+/* Sync Footer */
+.telemetry-sync-status {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--color-gray-medium);
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--color-border-light);
+}
+
+.sync-pulse {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #10b981;
+  box-shadow: 0 0 6px #10b981;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .twin-interactive-stage {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+  .twin-telemetry-panel {
+    max-width: 600px;
+    margin: 0 auto;
+    width: 100%;
+  }
+}

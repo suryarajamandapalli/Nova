@@ -1,0 +1,41 @@
+Respected Principals/ HoDs/Deans/ TPOs,
+Greetings from Acharya Nagarjuna University.
+*Registrations are open for the Startup Idea Pitch — an opportunity to win grant funding or cash prizes*.
+We are pleased to inform you that ANU is organising a One-Day Ideathon/Hackathon on 14 August 2026, from 9:00 AM to 5:00 PM under the RUSA 2.0 scheme, centres across Andhra Pradesh. 
+Guidelines are available in the registration form. 
+
+Registration Form: https://forms.gle/KCmrSViKibbxJKWY9
+Please find the below locations and reach out to bellow coordinators for any clarifications.
+
+Centres & Coordinators :
+1. ANU, Guntur – Syam: 6281405208
+2. SRR & CVR Government Degree College, Vijayawada – Durga Prasad: 6364944960
+3. SKVT Degree College, Rajamahendravaram – Narasimha: 6366995638
+4. Vikrama Simhapuri University, Nellore – Srinivas: 98485455624
+5. Sri Krishnadevaraya University, Anantapur – Subash: 6366974963
+6. Rayalaseema University, Kurnool – Mahender: 6366995619
+7. Yogi Vemana University, Kadapa – Avinash: 8050296824
+
+We kindly request you to share this information with your students, faculty, and concerned authorities and encourage maximum student participation.
+The Ideathon/Hackathon aims to promote innovative and interdisciplinary innovative ideas in **Life Sciences, Biotechnology, Biochemistry and their applications**. Ideas involving **Artificial Intelligence and Generative AI** that can be applied in these fields are also welcome.
+Snacks and lunch will be provided at the venue. 
+We sincerely seek your support in motivating interested students to register and present their innovative ideas.
+Thank you for your valuable cooperation and support.
+
+
+
+Title of the Topic:
+AI-Powered Multimodal Health Intelligence
+
+Brief Note about the Innovation (5 lines):
+An AI-powered platform that combines laboratory reports, symptoms, medical history and contextual health information.
+It analyzes health indicators across multiple observations to identify meaningful changes and evolving risk patterns.
+The system explains the major factors contributing to a change rather than providing an unexplained risk score.
+It provides cautious, non-diagnostic preventive guidance and encourages appropriate professional follow-up.
+The platform can also support multilingual communication and anonymized analysis of health patterns for research.
+
+How this Innovation is Useful to the Society:
+Health information is often fragmented across different reports, hospitals and visits, making it difficult to recognize gradual changes in health. This innovation helps individuals and healthcare workers understand health trends rather than isolated test results, potentially enabling earlier professional attention. Multilingual explanations can improve accessibility, while anonymized population-level insights can support research and public-health planning. The system is designed to assist healthcare professionals, not replace diagnosis or treatment decisions.
+
+
+
